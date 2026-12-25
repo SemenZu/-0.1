@@ -1,0 +1,26 @@
+{
+  "name": "banya-ne-greet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "«Баня не греет» — короткая визуальная новелла (Capacitor + Android APK через GitHub Actions)",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "sprites": "node tools/process-sprites.js",
+    "backgrounds": "node tools/make-backgrounds.js",
+    "icon": "node tools/make-icon.js",
+    "art": "npm run backgrounds && npm run icon",
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "assets:android": "capacitor-assets generate --android",
+    "android:build": "npm run android:add && npm run assets:android && npm run android:sync && cd android && gradlew.bat assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.6.11",
+    "@capacitor/core": "7.6.11"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "4.0.0",
+    "@capacitor/cli": "7.6.11",
+    "pngjs": "7.0.0"
+  }
+}

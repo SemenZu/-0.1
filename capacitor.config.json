@@ -1,0 +1,11 @@
+{
+  "appId": "com.banyanegreet.app",
+  "appName": "Баня не греет",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0b0707"
+  }
+}

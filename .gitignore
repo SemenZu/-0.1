@@ -1,0 +1,13 @@
+# зависимости
+node_modules/
+
+# сгенерированный Android-проект (создаётся в CI командой npx cap add android)
+android/
+ios/
+
+# артефакты сборки
+*.apk
+*.aab
+*.log
+.DS_Store
+Thumbs.db
